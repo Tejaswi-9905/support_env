@@ -1,0 +1,18 @@
+id: support_env
+name: Customer Support Environment
+description: Simulates customer support ticket handling with classification, priority and resolution tasks.
+
+entry_point: env:SupportEnv
+
+tasks:
+  - id: easy_task
+    description: Classify ticket into category
+    level: easy
+
+  - id: medium_task
+    description: Classify ticket and assign priority
+    level: medium
+
+  - id: hard_task
+    description: Full resolution with category, priority and action
+    level: hard
